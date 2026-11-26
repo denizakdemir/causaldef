@@ -5,7 +5,8 @@
 \alias{nsw_benchmark}
 \title{Lalonde National Supported Work (NSW) Benchmark}
 \format{
-A data frame with 2915 rows and 11 variables:
+A data frame with 18,927 rows and 11 variables (185 "nsw_treated",
+260 "nsw_control", 15,992 "cps_control", 2,490 "psid_control"):
 \describe{
 \item{treat}{Treatment indicator (1 = Job Training, 0 = Control)}
 \item{age}{Age in years}

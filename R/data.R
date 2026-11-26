@@ -3,7 +3,7 @@
 #' Simulated survival data comparing conditioning intensities in HCT.
 #' Illustrates competing risks (Relapse vs Death).
 #'
-#' @format A data frame with 800 rows and 7 variables:
+#' @format A data frame with 800 rows and 8 variables:
 #' \describe{
 #'   \item{id}{Patient ID}
 #'   \item{age}{Patient age in years}
@@ -52,7 +52,8 @@
 #' NSW groups with the observational CPS and PSID comparison groups, enabling precise
 #' calculation of the "deficiency" between observational and experimental inference.
 #'
-#' @format A data frame with 2915 rows and 11 variables:
+#' @format A data frame with 18,927 rows and 11 variables (185 "nsw_treated",
+#'   260 "nsw_control", 15,992 "cps_control", 2,490 "psid_control"):
 #' \describe{
 #'   \item{treat}{Treatment indicator (1 = Job Training, 0 = Control)}
 #'   \item{age}{Age in years}

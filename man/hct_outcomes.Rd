@@ -5,7 +5,7 @@
 \alias{hct_outcomes}
 \title{Hematopoietic Cell Transplantation Outcomes}
 \format{
-A data frame with 800 rows and 7 variables:
+A data frame with 800 rows and 8 variables:
 \describe{
 \item{id}{Patient ID}
 \item{age}{Patient age in years}

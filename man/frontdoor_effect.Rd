@@ -47,13 +47,21 @@ blocks all paths from treatment to outcome while being unaffected by confounders
 The front-door criterion (Pearl, 1995) identifies causal effects through
 a mediator M when:
 \enumerate{
-\item A -> M is unconfounded (M intercepts all directed paths from A to Y)
-\item M -> Y has no direct A effect except through M
-\item There's no unblocked back-door path from M to Y
+\item M intercepts every directed path from A to Y
+\item there is no unblocked back-door path from A to M
+\item every back-door path from M to Y is blocked by A
 }
+together with front-door positivity: \eqn{P(A=a) > 0} for the intervention
+value and \eqn{P(M=m|A=a') > 0} for every \eqn{a'} with \eqn{P(A=a') > 0}
+and every \eqn{m} with \eqn{P(M=m|A=a) > 0}. Without the second condition two
+models can share an observational law and still differ under \eqn{do(a)}.
 
-The front-door formula is:
+The front-door formula implemented here is the version without baseline
+covariates:
 \deqn{P(Y|do(a)) = \sum_m P(M=m|A=a) \sum_{a'} P(Y|M=m, A=a') P(A=a')}
+If the front-door conditions hold only conditionally on covariates W, the
+adjustment must use \eqn{P(A=a'|W=w)} inside each stratum, not the marginal
+\eqn{P(A=a')}; this function does not implement that conditional version.
 
 When these assumptions hold, the manuscript's Front-Door Kernel Existence theorem
 (\code{thm:frontdoor}) implies \eqn{\delta = 0}.

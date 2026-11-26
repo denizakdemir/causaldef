@@ -1,3 +1,17 @@
+# causaldef 0.3.0.9000 (development)
+
+## Documentation
+
+* `frontdoor_effect()`: the three front-door conditions are now stated as in the
+  manuscript (M intercepts all directed paths; no unblocked back-door path from A
+  to M; back-door paths from M to Y blocked by A), the front-door positivity
+  condition is stated explicitly, and the help page says that the implemented
+  formula is the covariate-free version (conditional on W one must use
+  P(A=a'|W=w)). No numerical output changes.
+* `nsw_benchmark`: the help page now gives the correct size (18,927 rows, not
+  2,915) and the row count of each `sample_id` group. The data are unchanged.
+* `hct_outcomes`: the help page now says 8 variables, not 7.
+
 # causaldef 0.3.0
 
 ## Corrections to decision-theoretic bounds (numerical outputs change)
